@@ -8,29 +8,6 @@ The project is intended to support human decisions, not make automated hiring de
 
 This repository is currently in the development stage.
 
-### Present in the repository
-
-- Python/FastAPI project structure
-- PDF text extraction service
-- Character-based, overlapping text chunking
-- Amazon Bedrock embedding integration
-- Amazon S3 upload integration
-- PostgreSQL and pgvector schema
-- PostgreSQL connection and vector search helpers
-- Resume ingestion orchestration
-- Database connection test script
-- React/Vite frontend scaffold
-
-### Still in progress
-
-- FastAPI route implementation
-- Candidate ranking implementation
-- Bedrock LLM analysis and follow-up answers
-- React user interface
-- Bulk ingestion script validation
-- Automated retrieval and grounding evaluation
-- Security controls and deployment
-
 ## Problem
 
 Recruiters often need to search hundreds of resumes for a role. Exact keyword search is insufficient because a resume may describe the same capability with different words. For example, "REST services in Flask" can satisfy a requirement for "API development experience."
